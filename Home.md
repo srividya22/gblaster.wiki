@@ -15,4 +15,7 @@
 3. Once you are done run ./submit_snakemake.sh 
 
 ### Output:
+1. report.txt in the output filepath 
+### Example output:
+https://github.com/srividya22/gblaster/blob/master/test/maize_comparison_stats.txt 
 
