@@ -7,11 +7,10 @@
 4. bedtools : conda install -c bioconda bedtools 
 
 
-### Installation:****
+### Installation:
+
 1. Clone github repository : git clone https://github.com/srividya22/gblaster.git
-   cd gblaster
+   ; cd gblaster
 2. Fill the config.yaml file with paths to the reference genome, query genomes , output directory , logs directory.
-3. Once you are done run ./submit 
+3. Once you are done run ./submit_snakemake.sh 
    
-
-
